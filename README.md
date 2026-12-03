@@ -106,9 +106,13 @@ Beyond that:
 
 <div align="center">
 
-[![Ifeoluwa's GitHub Stats](https://github-readme-stats-sigma-five.vercel.app/api?username=pheobeayo&show_icons=true&theme=dracula&hide=issues)](https://github.com/pheobeayo)
+[![Ifeoluwa's GitHub Profile](./profile-summary-card-output/dracula/0-profile-details.svg)](https://github.com/pheobeayo)
 
-[![Top Languages](https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=pheobeayo&layout=compact&theme=dracula&langs_count=8)](https://github.com/pheobeayo)
+<a href="https://github.com/pheobeayo?tab=repositories"><img src="./profile-summary-card-output/dracula/3-stats.svg" alt="GitHub Stats" height="180" /></a>
+<a href="https://github.com/pheobeayo?tab=repositories"><img src="./profile-summary-card-output/dracula/2-most-commit-language.svg" alt="Most Commit Languages" height="180" /></a>
+
+<a href="https://github.com/pheobeayo?tab=repositories"><img src="./profile-summary-card-output/dracula/1-repos-per-language.svg" alt="Repos per Language" height="180" /></a>
+<a href="https://github.com/pheobeayo"><img src="./profile-summary-card-output/dracula/4-productive-time.svg" alt="Productive Time" height="180" /></a>
 
 [![GitHub Streak](https://streak-stats.demolab.com?user=pheobeayo&theme=dracula&hide_border=false)](https://github.com/pheobeayo)
 
